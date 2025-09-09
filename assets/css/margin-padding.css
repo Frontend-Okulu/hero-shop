@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui;
+}
+
+/* 
+  secici {
+    ozellik: deger
+  } 
+*/
+
+.margin-box {
+  background-color: lightcoral;
+  width: 300px;
+  height: 200px;
+
+  margin: 50px;
+
+  /* margin-block: 50px;
+  margin-inline: 25px; */
+
+  /* margin-top: ;
+  margin-bottom: ;
+  margin-right: ;
+  margin-left: ; */
+}
+
+.padding-box {
+  background-color: lightseagreen;
+  width: 300px;
+  height: 200px;
+
+  /* 
+  margin-left: -100px;
+  margin-top: 50px; 
+  olabildigince bu iki kodu kullanmamaya calisalim 
+  */
+
+  margin-left: 100px;
+
+  padding: 50px;
+}
